@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Support · Subline</title>
+<title>Help and contact · Subline</title>
+<meta name="description" content="Contact Subline, and answers on logging in, builder approval, prices, cancelling, refunds and deleting your account.">
 <meta name="theme-color" content="#0F1214">
 <link rel="icon" href="/favicon.png">
 <style>
@@ -26,20 +27,49 @@ h2{color:var(--green);font-size:19px;margin:34px 0 6px}
 .draft{display:inline-block;color:var(--black);background:var(--yellow);font-weight:700;font-size:12px;padding:2px 8px;border-radius:6px;margin-left:6px}
 .card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px 22px;margin:22px 0}
 .lead{font-size:19px;color:var(--text)}
+h3{color:var(--text);font-size:17px;margin:0 0 8px}
+strong{color:var(--text)}
+.btn{display:inline-block;background:var(--green);color:var(--black);font-weight:800;text-decoration:none;padding:14px 26px;border-radius:12px;margin-top:8px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.two .card{margin:10px 0}
+.card p:first-child{margin-top:0}.card p:last-child{margin-bottom:0}
+ol{margin:0;padding-left:20px}li{margin:6px 0}
+table{width:100%;border-collapse:collapse;margin-bottom:12px}th,td{text-align:left;vertical-align:top;padding:9px 0;border-bottom:1px solid var(--border)}th{color:var(--text);font-weight:600;padding-right:16px;width:36%}
+details{background:var(--surface);border:1px solid var(--border);border-radius:12px;margin:10px 0;padding:0 18px}
+summary{cursor:pointer;color:var(--text);font-weight:600;padding:14px 0}
+details p{margin:0 0 14px}
+@media(max-width:560px){header{flex-wrap:wrap;gap:10px}nav a{margin:0 18px 0 0}.two{grid-template-columns:1fr;gap:0}h1{font-size:42px}}
 footer{color:var(--muted);font-size:13px;padding-top:40px;padding-bottom:40px;border-top:1px solid var(--border);margin-top:56px}
 footer a{color:var(--muted)}
 </style>
 </head>
 <body>
 <div class="tape"></div>
-<header><a class="brand" href="/"><svg class="mark" viewBox="0 0 100 80" aria-hidden="true"><polyline points="4,56 26,56 34,68 50,16 66,68 74,56 96,56" fill="none" stroke="#2BD47D" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>subline</a><nav><a href="/">Home</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/support/" aria-current="page">Support</a></nav></header>
+<header><a class="brand" href="/"><svg class="mark" viewBox="0 0 100 80" aria-hidden="true"><polyline points="4,56 26,56 34,68 50,16 66,68 74,56 96,56" fill="none" stroke="#2BD47D" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>subline</a><nav><a href="/">Home</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/support/" aria-current="page">Help</a></nav></header>
 <main>
-<h1>Support</h1>
-<p>Need a hand with Subline? Email <a href="mailto:support@subline.com.au">support@subline.com.au</a> and we'll get back to you, usually within one business day.</p>
-<h2>Deleting your account</h2>
-<p>In the app: home screen → <strong>Account, privacy &amp; help</strong> → <strong>Delete my account</strong>. It removes your profile, photos, documents, jobs, messages and reviews straight away. If you can't get into the app, email us from the address on your account and we'll delete it for you.</p>
-<h2>Reporting someone</h2>
-<p>In a chat or on a review, tap <strong>Options</strong> → <strong>Report</strong>, or block them. We look at every report within 24 hours.</p>
+<h1>Help and contact</h1>
+<div class="card"><h3>Contact us</h3><p>Email <a href="mailto:support@subline.com.au">support@subline.com.au</a>. We usually reply within one business day.</p><p>Tell us the email you use for Subline and what went wrong. A screenshot helps. Never send us your login code or card details.</p></div>
+<h2>Getting started</h2>
+<details><summary>Who can use Subline?</summary><p>Builders, carpentry businesses and subcontract carpenters in Australia, aged 18 or over.</p></details>
+<details><summary>Is it on Android?</summary><p>Not yet. Subline is on iPhone now, and coming to Google Play.</p></details>
+<details><summary>My login code hasn't arrived</summary><p>It can take a minute. Check your junk folder, and check the email address is spelt right.</p><p>Still nothing? Email <a href="mailto:support@subline.com.au">support@subline.com.au</a> from the address you're trying to log in with.</p></details>
+<h2>For builders</h2>
+<details><summary>How do I get approved?</summary><p>Add your ABN, home suburb and the work you do, and tell us if you're registered or licensed. If you are, add your licence number and a photo or PDF of it. A person at Subline then checks your details.</p></details>
+<details><summary>Do I need a builder licence to join?</summary><p>No. If you're not registered or licensed, say so and join with your ABN. You're still responsible for holding any licence your work needs.</p></details>
+<details><summary>Why wasn't I approved?</summary><p>It can happen if we can't match your details. If you think we got it wrong, email <a href="mailto:support@subline.com.au">support@subline.com.au</a> with your business name and ABN.</p></details>
+<h2>For chippies</h2>
+<details><summary>Do I have to upload tickets and insurance?</summary><p>No, but it helps builders choose you. When we've looked at a document, your profile shows a "Sighted by Subline" badge. Builders can't see the document or its number.</p></details>
+<details><summary>Can I hide my profile?</summary><p>Yes. Edit your profile and turn off <strong>Show my profile to builders</strong>.</p></details>
+<details><summary>Does Subline pay me?</summary><p>No. You agree on rates and invoice the builder directly. We never handle your pay or take a cut.</p></details>
+<h2>Payments</h2>
+<details><summary>What does it cost?</summary><p>Nothing right now. We'll tell you in the app, with a date, before that changes.</p><p>After that, chippies pay $20 a month. Builders pay $25 for one job post or $40 a month for unlimited. Prices include GST. You will never be charged without agreeing first.</p></details>
+<details><summary>How do I cancel a subscription?</summary><p>On your iPhone, open <strong>Settings</strong>, tap your name, tap <strong>Subscriptions</strong>, then <strong>Subline</strong>. Cancel at least 24 hours before it renews. You keep access until the end of the month you paid for.</p><p>Deleting the app or your Subline account doesn't cancel it. Cancel first.</p></details>
+<details><summary>How do I get a refund?</summary><p>Apple takes the payment, so ask Apple at <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>. If you get stuck, email <a href="mailto:support@subline.com.au">support@subline.com.au</a>. Your rights under the Australian Consumer Law still apply.</p></details>
+<h2>Safety and your account</h2>
+<details><summary>How do I report or block someone?</summary><p>In a chat, tap <strong>Options</strong> to report or block them. On a review, tap <strong>Report this review</strong>. We look at every report within 24 hours.</p><p>Don't pay anyone money upfront or share bank logins through Subline. If someone asks, report them.</p></details>
+<details><summary>What should I check before work starts?</summary><p>Check the other person's ABN on <a href="https://abr.business.gov.au/">ABN Lookup</a>, ask for a current certificate of insurance, and check any licence or White Card the work needs. Agree on the rate and who supplies what in writing.</p></details>
+<details><summary>How do I delete my account?</summary><p>On the home screen, tap <strong>Account, privacy &amp; help</strong>, then <strong>Delete my account</strong>. It removes your profile, photos, documents, jobs, messages and reviews straight away, and can't be undone. If you have a subscription, cancel it first.</p><p>Can't get into the app? Email <a href="mailto:support@subline.com.au">support@subline.com.au</a> from the address on your account and we'll delete it for you.</p></details>
+<details><summary>What do you do with my information?</summary><p>We don't sell it or use ad trackers. The details are in our <a href="/privacy/">privacy policy</a>.</p></details>
 </main>
 <footer>Subline is run by Prime Group Building &amp; Maintenance Pty Ltd (ACN 672 025 151), Victoria, Australia. Contact <a href="mailto:support@subline.com.au">support@subline.com.au</a>.<br>Suburb data from <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0).</footer>
 </body>
